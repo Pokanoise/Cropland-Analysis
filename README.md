@@ -7,7 +7,7 @@ question is spatial), runs it against PostgreSQL through a read-only sandbox, ve
 result, and explains the answer. The language model plans and calls tools; PostgreSQL
 computes every number.
 
-[Presentation](https://docs.google.com/presentation/d/1lRSPRS2cKeGp0J6vFZINa92plPVdL_qD30vqLH2vg3c/edit)
+[Report]([https://docs.google.com/presentation/d/1lRSPRS2cKeGp0J6vFZINa92plPVdL_qD30vqLH2vg3c/edit](https://docs.google.com/document/d/1bZNqTGK_lkA5vFhh7gHSqQv7OUU84TW2/edit))
 
 ## Architecture
 
